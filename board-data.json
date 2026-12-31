@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-31",
-  "updatedAt": "2026-12-31T10:12:54+08:00",
+  "updatedAt": "2026-12-31T17:33:48+08:00",
   "regions": [],
   "treeHallEntries": [
     {
@@ -20,6 +20,6 @@
   ],
   "treeHallMeta": {
     "currentLeader": "",
-    "lastSyncAt": "2026-12-31T02:12:54.273Z"
+    "lastSyncAt": "2026-12-31T09:33:48.325Z"
   }
 }
